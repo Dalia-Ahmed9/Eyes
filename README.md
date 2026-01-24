@@ -8,8 +8,8 @@ The application allows Egyptians to upload meaningful and grateful images of Egy
 ---
 <p align="center">
   <img src="assets/readme/start_screen.jpeg" width="250" />
-  <img src="assets/readme/Register_Screen.jpeg" width="250" />
-  <img src="assets/readme/Login_Screen.jpeg" width="250" />
+  <img src="assets/readme/Register Screen.jpeg" width="250" />
+  <img src="assets/readme/Login Screen.jpeg" width="250" />
 </p>
 
 
