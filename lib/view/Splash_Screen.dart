@@ -1,4 +1,5 @@
 import 'package:eyes/utils/colors.dart';
+import 'package:eyes/utils/const/images.dart';
 import 'package:eyes/view/reusedWidgets/languageswitch.dart';
 import 'package:eyes/view/reusedWidgets/startButton.dart';
 import 'package:flutter/material.dart';
@@ -69,7 +70,7 @@ class _SplashScreenState extends State<SplashScreen>
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Image.asset('assets/images/logo2.png', height: 200, width: 200),
+                Image.asset(Images.logo2, height: 200, width: 200),
                 SizedBox(height: 20),
 
                 SlideTransition(
@@ -102,7 +103,11 @@ class _SplashScreenState extends State<SplashScreen>
                 SizedBox(height: 70),
                 SlideTransition(
                   position: slidingAnimation2,
-                  child: MainButton(text: 'Get Started'),
+                  child: MainButton(
+                    text: 'Get Started',
+                    buttonwidth: MediaQuery.of(context).size.width * 0.5,
+                    onpressed: () {},
+                  ),
                 ),
                 SizedBox(height: 20),
                 SlideTransition(

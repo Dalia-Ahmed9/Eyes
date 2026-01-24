@@ -2,16 +2,22 @@ import 'package:eyes/utils/colors.dart';
 import 'package:flutter/material.dart';
 
 class MainButton extends StatelessWidget {
-  const MainButton({super.key, required this.text});
+  const MainButton({
+    super.key,
+    required this.text,
+    required this.buttonwidth,
+    required this.onpressed,
+  });
   final String text;
-
+  final double buttonwidth;
+  final VoidCallback onpressed;
   @override
   Widget build(BuildContext context) {
     return Container(
-      width: MediaQuery.of(context).size.width * 0.5,
+      width: buttonwidth,
 
       child: ElevatedButton(
-        onPressed: () {},
+        onPressed: onpressed,
         style: ElevatedButton.styleFrom(
           backgroundColor: AppColors.buttonColor,
           shape: RoundedRectangleBorder(
